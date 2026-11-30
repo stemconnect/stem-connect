@@ -5,7 +5,7 @@ name: Check listings
 
 on:
   schedule:
-    - cron: "0 13 */3 * *"   # about 8 a.m. Central, every third day
+    - cron: "0 13 * * *"     # about 8 a.m. Central, every day
   workflow_dispatch:          # lets you run it any time from the Actions tab
 
 permissions:

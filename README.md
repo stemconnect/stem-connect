@@ -134,7 +134,7 @@ just these.
 
 ## Automatic link check and updates (every three days)
 
-`.github/workflows/check-listings.yml` runs on GitHub every third day. It visits every
+`.github/workflows/check-listings.yml` runs on GitHub every day. It visits every
 official link and posts the results in an issue called **Listings check**:
 
 - **Broken links:** pages that didn't load.
