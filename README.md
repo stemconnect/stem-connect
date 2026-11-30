@@ -145,7 +145,7 @@ official link and posts the results in an issue called **Listings check**:
 Two hours later a scheduled Claude routine
 (https://claude.ai/code/routines/trig_01B8pWmmWBm8dkbeJ3ZEphzy) reads that issue, fixes what
 it flagged from each official site, removes programs that have ended, adds a few new verified
-ones, and pushes to `main`. GitHub Pages and Vercel (https://stem-connect-beta.vercel.app/)
+ones, and pushes to `main`. GitHub Pages and Vercel (https://connectstem.vercel.app/)
 both redeploy from `main`. Listings it adds or edits get a `"checked"` date of their own.
 
 **Turning it on.** The `.github` folder is hidden in Finder, so add the workflow through the
