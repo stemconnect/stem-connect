@@ -2,7 +2,7 @@
 
 // Set to an email address to let "Suggest a listing" open a pre-filled email.
 const SUBMIT_EMAIL = "";
-const V = "24"; // bump with the ?v= in index.html when data changes
+const V = "25"; // bump with the ?v= in index.html when data changes
 
 const app = document.getElementById("app");
 const drawer = document.getElementById("drawer");
